@@ -1,0 +1,11 @@
+probe 1048576 FAIL
+probe 685056 OK
+probe 866304 FAIL
+probe 775168 OK
+probe 820224 FAIL
+probe 797696 FAIL
+grep: ~/dev/llm/deploy/bisect/q4-ncmoe40-q8-probe-786432.log: No such file or directory
+probe 786432 OK
+probe 791552 OK
+probe 794624 OK
+q4-ncmoe40-q8 BISECT_DONE max_ok=794624 first_fail=797696

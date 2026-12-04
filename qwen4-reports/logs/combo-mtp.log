@@ -1,0 +1,7 @@
+baseline 54.24 tok/s draft_n None accepted None 
+baseline 58.89 tok/s draft_n None accepted None 
+mtp-draft-rtx2060 60.79 tok/s draft_n 317 accepted 224 
+mtp-draft-rtx2060 61.41 tok/s draft_n 317 accepted 224 
+mtp-draft-arc-sycl1 44.01 tok/s draft_n 315 accepted 225 
+mtp-draft-arc-sycl1 61.68 tok/s draft_n 315 accepted 225 
+COMBO_MTP_DONE

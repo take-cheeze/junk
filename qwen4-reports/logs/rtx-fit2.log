@@ -1,0 +1,7 @@
+C-ncmoe40-nocache 20.12 tok/s 
+C-ncmoe40-nocache 19.98 tok/s 
+A-cache1g 8.05 tok/s 
+A-cache1g 8.18 tok/s 
+B-layers0-1-gpu 21.37 tok/s 
+B-layers0-1-gpu 21.11 tok/s 
+RTX_DONE

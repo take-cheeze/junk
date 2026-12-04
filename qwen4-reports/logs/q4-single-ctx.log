@@ -1,0 +1,10 @@
+probe 1048576 FAIL
+probe 528384 FAIL
+probe 268288 FAIL
+probe 138240 FAIL
+probe 72704 FAIL
+probe 39936 FAIL
+probe 23552 OK
+probe 31744 OK
+probe 35840 OK
+q4-single-q8 BISECT_DONE max_ok=35840 first_fail=39936

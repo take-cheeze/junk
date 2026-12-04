@@ -1,0 +1,10 @@
+ncmoe=0 p1 50.97 tok/s 215 tokens
+ncmoe=0 p2 57.89 tok/s 384 tokens
+ncmoe=0 p3 57.9 tok/s 169 tokens
+ncmoe=16 p1 30.63 tok/s 219 tokens
+ncmoe=16 p2 33.22 tok/s 384 tokens
+ncmoe=16 p3 33.01 tok/s 149 tokens
+ncmoe=40 p1 19.05 tok/s 239 tokens
+ncmoe=40 p2 19.88 tok/s 384 tokens
+ncmoe=40 p3 19.78 tok/s 176 tokens
+SPEED_DONE

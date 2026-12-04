@@ -1,0 +1,4 @@
+== UD-IQ3_S
+| qwen4exp 35B.A3B IQ3_S - 3.4375 bpw |  27.75 GiB |    56.38 B | SYCL       | 999 |   q8_0 |   q8_0 |   1 | SYCL0/SYCL1  | 1.00/1.00    | per_layer_token_embd=CPU | pp512 @ d500000 |        104.57 ± 0.00 |
+| qwen4exp 35B.A3B IQ3_S - 3.4375 bpw |  27.75 GiB |    56.38 B | SYCL       | 999 |   q8_0 |   q8_0 |   1 | SYCL0/SYCL1  | 1.00/1.00    | per_layer_token_embd=CPU | tg128 @ d500000 |         16.24 ± 0.00 |
+DEEP_IQ3_DONE

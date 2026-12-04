@@ -1,0 +1,9 @@
+== Q4_K_M
+| qwen4exp 35B.A3B Q4_K - Medium |  32.76 GiB |    56.38 B | SYCL       | 999 |   q8_0 |   q8_0 |   1 | SYCL0/SYCL1  | 1.00/1.00    | per_layer_token_embd=CPU | pp512 @ d500000 |        104.80 ± 0.00 |
+| qwen4exp 35B.A3B Q4_K - Medium |  32.76 GiB |    56.38 B | SYCL       | 999 |   q8_0 |   q8_0 |   1 | SYCL0/SYCL1  | 1.00/1.00    | per_layer_token_embd=CPU | tg128 @ d500000 |         16.62 ± 0.00 |
+== UD-IQ3_S
+gguf_init_from_file: failed to open GGUF file '~/dev/llm/models/Qwen4-35B-A3B-GGUF/UD-IQ3_S/Qwen4-35B-A3B-UD-IQ3_S-00002-of-00002.gguf' (No such file or directory)
+llama_model_load: error loading model: llama_model_loader: failed to load GGUF split from ~/dev/llm/models/Qwen4-35B-A3B-GGUF/UD-IQ3_S/Qwen4-35B-A3B-UD-IQ3_S-00002-of-00002.gguf
+llama_model_load_from_file_impl: failed to load model
+llama_bench: error: failed to load model '~/dev/llm/models/Qwen4-35B-A3B-GGUF/UD-IQ3_S/Qwen4-35B-A3B-UD-IQ3_S-00001-of-00002.gguf'
+DEEP_DONE

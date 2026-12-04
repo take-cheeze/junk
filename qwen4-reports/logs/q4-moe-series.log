@@ -1,0 +1,32 @@
+probe 1048576 FAIL
+probe 541696 FAIL
+probe 288768 FAIL
+probe 161792 OK
+probe 225280 FAIL
+probe 193536 FAIL
+probe 177152 OK
+grep: ~/dev/llm/deploy/bisect/q4-ncmoe8-q8-probe-185344.log: No such file or directory
+probe 185344 FAIL
+probe 181248 FAIL
+q4-ncmoe8-q8 BISECT_DONE max_ok=177152 first_fail=181248
+probe 1048576 FAIL
+probe 541696 FAIL
+probe 288768 FAIL
+probe 161792 OK
+probe 225280 OK
+probe 257024 FAIL
+grep: ~/dev/llm/deploy/bisect/q4-ncmoe8-q4-probe-240640.log: No such file or directory
+probe 240640 FAIL
+probe 232448 OK
+probe 236544 OK
+q4-ncmoe8-q4 BISECT_DONE max_ok=236544 first_fail=240640
+probe 1048576 FAIL
+probe 541696 FAIL
+probe 288768 OK
+probe 414720 FAIL
+probe 351232 FAIL
+probe 319488 OK
+probe 334848 FAIL
+probe 326656 FAIL
+probe 322560 OK
+q4-ncmoe16-q8 BISECT_DONE max_ok=322560 first_fail=326656
