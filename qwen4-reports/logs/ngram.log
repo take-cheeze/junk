@@ -1,0 +1,5 @@
+baseline 45.24 tok/s draft_n None accepted None
+baseline 56.38 tok/s draft_n None accepted None
+ngram-mod 78.18 tok/s draft_n 256 accepted 183
+ngram-mod 198.76 tok/s draft_n 256 accepted 232
+NGRAM_DONE

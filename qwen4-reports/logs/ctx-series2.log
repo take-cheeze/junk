@@ -1,0 +1,12 @@
+probe 1048576 FAIL
+probe 655360 OK
+probe 851968 FAIL
+probe 753664 OK
+probe 802816 OK
+probe 827392 FAIL
+probe 815104 OK
+probe 821248 OK
+probe 824320 FAIL
+iq3-ncmoe40-q8 BISECT_DONE max_ok=821248 first_fail=824320
+probe 1048576 OK
+iq3-ncmoe40-q4 BISECT_DONE max_ok=1048576
