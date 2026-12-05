@@ -34,3 +34,12 @@ For reference, llama.cpp on the same Q4_K_M model, single B60 with all experts o
 - Prefill: 819,199 tokens in 1,022 s (**801 tok/s**), time to first token about 17 min.
 - Decode: **41.4 tok/s**, 140 of 214 drafts accepted (65%).
 - **Quality: poor.** The first ~20 tokens are fluent Markdown, then the output loops on the same table row (`| #460 | ... | Race fix |`, `#461`, `#462`, ...). Greedy decoding repeats itself at this length. It is not yet known whether the cause is the model or the engine; llama.cpp was not run at 800K.
+
+## 790K context (real text, greedy, 256 generated tokens, 32 GB memory cap)
+
+- Prefill: 789,999 tokens in 996 s (**793 tok/s**), time to first token about 16.6 min.
+- Decode: **29.8 tok/s**, 141 of 207 drafts accepted (68%).
+- Run completed (exit 0). No device loss and no OOM kill. Log: `logs/strata-790k-capped.log`.
+- **Quality: poor, same as 800K.** The generated IDs repeat: the 8-token sequence `13 198 12 2972 760 878 579 1765` occurs 5 times in 256 tokens. Checked on token IDs (the pack tokenizer does not decode here), not on decoded text.
+- Two earlier 790K attempts (1,048,576 max context, then 800,000) died with `level_zero backend failed with error: 20 (UR_RESULT_ERROR_DEVICE_LOST)` during prefill at `engine/sycl/src/prefill/prefill.cpp:5828`. The first attempt then hung. The host had about 25–33 GB of shmem and little free RAM at the time (kernel OOM kills of desktop processes at 18:40 and 18:44). The 32 GB cap has not been tested against the device-lost failure as a cause.
+- llama.cpp could not be run at 790K: the SYCL build aborts in `ggml-sycl.cpp:4352` (`dpct::gemm_batch`, offset exceeds int range). A same-length comparison still needs a shorter context (for example about 500K).
