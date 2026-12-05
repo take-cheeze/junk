@@ -1,0 +1,11 @@
+== real 8192
+speculation              194 rounds of 4, drafts accepted 62 of 237 (0.262), 1.32 tokens per round
+decode                   256 tokens in 5868.8 ms  ->  43.62 tok/s
+prefill                  8191 tokens in 7043.4 ms  ->  1162.94 tok/s  (time to first token 7333.7 ms)
+output  : 220 18 17 15 87 16 15 17 19 15 345 28 18 198 220 220 16 21 13 15 21 1411 220 17 20 13 19 17 586 26 220 16 15 17 19 15 87 17 20 21 15 345 28 16 220 16 23 17 13 22 16 1411 220 17 23 23 13 24 2
+== real 102400
+speculation              154 rounds of 4, drafts accepted 104 of 226 (0.460), 1.68 tokens per round
+decode                   256 tokens in 4535.9 ms  ->  56.44 tok/s
+prefill                  102399 tokens in 71286.0 ms  ->  1436.45 tok/s  (time to first token 71579.2 ms)
+output  : 7561 1510 2721 27896 7561 1510 33413 7561 1510 3369 605 7561 1510 3369 4546 7561 198 63 1030 605 7561 1510 29625 79446 7561 1510 70921 79446 7561 1510 44967 79446 7561 1510 21901 7561 1510 1
+REAL_DONE

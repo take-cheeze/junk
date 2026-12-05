@@ -1,0 +1,10 @@
+== 8192
+decode                   64 tokens in 909.5 ms  ->  70.37 tok/s
+prefill                  8191 tokens in 6227.4 ms  ->  1315.32 tok/s  (time to first token 6444.4 ms)
+== 32768
+decode                   64 tokens in 955.3 ms  ->  66.99 tok/s
+prefill                  32767 tokens in 19135.7 ms  ->  1712.35 tok/s  (time to first token 19364.3 ms)
+== 102400
+decode                   64 tokens in 810.0 ms  ->  79.01 tok/s
+prefill                  102399 tokens in 60723.0 ms  ->  1686.33 tok/s  (time to first token 60994.8 ms)
+DEPTH_STRATA_DONE
