@@ -28,3 +28,9 @@ For reference, llama.cpp on the same Q4_K_M model, single B60 with all experts o
 - The expert cache has no routing profile for this model, so placement is not tuned.
 - Acceptance and decode speed depend strongly on the prompt.
 - Engine source was not audited; only the setup script and the code paths used were read.
+
+## 800K context (real text, greedy, 256 generated tokens)
+
+- Prefill: 819,199 tokens in 1,022 s (**801 tok/s**), time to first token about 17 min.
+- Decode: **41.4 tok/s**, 140 of 214 drafts accepted (65%).
+- **Quality: poor.** The first ~20 tokens are fluent Markdown, then the output loops on the same table row (`| #460 | ... | Race fix |`, `#461`, `#462`, ...). Greedy decoding repeats itself at this length. It is not yet known whether the cause is the model or the engine; llama.cpp was not run at 800K.
